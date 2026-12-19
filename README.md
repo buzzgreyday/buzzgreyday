@@ -1,6 +1,6 @@
 <h1>Hi, I'm Michael</h1>
 
-<p>Currently working as a software developer in Copenhagen, Denmark</p>
+<p>Currently working as a software developer in Copenhagen, Denmark.</p>
 
 <p>Recent projects:</p>
 <ol>
