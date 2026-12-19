@@ -4,7 +4,7 @@
 
 <p>Recent projects:</p>
 <ol>
-<li><a href="https://github.com/buzzgreyday/workchat">Workchat</a>: a full-stack AI CV chat (FastAPI, Next.js, PostgreSQL) that ships as an embeddable <code><workchat-chat></code> web component, so hiring managers can ask an LLM agent about my background instead of reading a static resume.</li>
+<li><a href="https://github.com/buzzgreyday/workchat">Workchat</a>: a full-stack AI CV chat (FastAPI, Next.js, PostgreSQL) that ships as an embeddable <code>workchat-chat</code> web component, so hiring managers can ask an LLM agent about my background instead of reading a static resume.</li>
 <li><a href="https://github.com/buzzgreyday/pypergraph">Pypergraph</a>: a Python SDK for Constellation Network that gives Python developers the same tools <a href="https://github.com/StardustCollective/dag4.js">DAG4.js</a> gives JavaScript developers.</li>
 <li><a href="https://github.com/buzzgreyday/stargazer-wallet-ledger">Stargazer Wallet x Ledger</a>: adds <code>TransactionV2</code> support for Ledger hardware wallets.</li>
 </ol>
