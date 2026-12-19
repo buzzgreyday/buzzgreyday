@@ -2,7 +2,7 @@
 
 <p>Currently working as a software developer in Copenhagen, Denmark</p>
 
-<p>My most recent contributions:</p>
+<p>Recent projects:</p>
 <ol>
 <li><a href="https://github.com/buzzgreyday/workchat">Workchat</a>: a full-stack AI-powered CV chat app (FastAPI, Next.js, PostgreSQL) that lets hiring managers ask an LLM agent questions about my background instead of reading a static resume.</li>
 <li><a href="https://github.com/buzzgreyday/pypergraph">Pypergraph Python SDK</a>: a Python SDK for Constellation Network that gives Python developers the same tools <a href="https://github.com/StardustCollective/dag4.js">DAG4.js</a> gives JavaScript developers.</li>
