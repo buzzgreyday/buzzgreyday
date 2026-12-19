@@ -1,18 +1,14 @@
-<h1>Hi, I'm Michael 👋</h1>
+<h1>Hi, I'm Michael</h1>
 
-<p style="font-size: 16px;">This is where I share code and temporarily break stuff I like.</p>
-
-<a href="https://www.buymeacoffee.com/buzzgreyday" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 60px !important;width: 217px !important;" ></a>
+<p style="font-size: 16px;">Currently working as a software developer in Copenhagen, Denmark</p>
 
 <div style="font-size: 16px;">
-    <p>⌨️ My most recent contributions:</p>
+    <p>My most recent contributions:</p>
     <ol>
         <li><a href="https://github.com/buzzgreyday/workchat">Workchat</a> — a full-stack AI-powered CV chat app (FastAPI, Next.js, PostgreSQL) that lets hiring managers ask an LLM agent questions about my background instead of reading a static resume (which might be a bad idea but it's fun to make). Contact me to get a token and try it out!</li>
         <li><a href="https://github.com/buzzgreyday/pypergraph">Pypergraph Python SDK</a> aims to provide Python developers with the same tools as <a href="https://github.com/StardustCollective/dag4.js">DAG4.js</a></li>
         <li>Enabling Ledger HW support for <a href="https://github.com/buzzgreyday/stargazer-wallet-ledger">Stargazer Wallet</a> by adding <code>TransactionV2</code> support</li>
     </ol>
-    <p>🌱 I’m currently messing around with MCP servers.</p>
-    <p>💬 Ask me about philosophy - I hold a master's degree, and I'm especially interested in epistemology and history of philosophy.</p>
 </div>
 
 <h3>Where to find me:</h3>
